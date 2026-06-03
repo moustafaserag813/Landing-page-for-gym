@@ -1,0 +1,308 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+}
+body {
+  font-family: "Inter", sans-serif;
+}
+.contanier {
+  width: 80%;
+  margin: auto;
+
+}
+
+.clear-fix {
+  clear: both;
+}
+
+#hero {
+  height: 100vh;
+  padding-top: 100px;
+}
+
+.header {
+  width: 50%;
+  float: left;
+  padding-right: 80px;
+}
+.hero-img {
+  width: 30%;
+  border-radius: 20px;
+  float: left;
+}
+h1 {
+  font-size: 70px;
+}
+h2 {
+  font-size: 40px;
+}
+h3 {
+  font-size: 30px;
+}
+h4 {
+  font-size: 20px;
+}
+p {
+  color: #99a1af;
+}
+.secbutton {
+  padding: 16px 32px;
+  border-radius: 10px;
+  display: flex;
+  gap: 16px;
+}
+.start {
+  background-color: black;
+  color: #ffffff;
+  font-size: 20px;
+}
+.learn {
+  background-color: transparent;
+  color: black;
+  font-size: 20px;
+}
+
+.tittle {
+  text-align: center;
+  width: 50%;
+  margin: 30px auto;
+}
+
+#choose .items .item {
+  width: 33.33%;
+  float: left;
+  padding: 40px 15px;
+}
+.partone {
+  text-align: center;
+  color: #101828;
+  background-color: #dbeafe;
+  border-radius: 20px;
+  padding: 40px 0;
+}
+.parttwo {
+  text-align: center;
+  color: #101828;
+  background-color: #d0fae5;
+  border-radius: 20px;
+  padding: 40px 0;
+}
+.partthree {
+  text-align: center;
+  color: #101828;
+  background-color: #f3e8ff;
+  border-radius: 20px;
+  padding: 40px 0;
+}
+#hero .items .item .ineer {
+  padding: 15px 15px;
+
+}
+
+.outer {
+  width: 70px;
+  height: 70px;
+  padding: 15px;
+  text-align: center;
+  margin: auto;
+  border-radius: 15px;
+}
+.in {
+  width: 35px;
+  height: 35px;
+  background-color: #ffffff;
+  text-align: center;
+  margin: auto;
+  border-radius: 10px;
+}
+.partone .outer {
+  background-color: #155dfc;
+}
+.parttwo .outer {
+  background-color: #009966;
+}
+.partthree .outer {
+  background-color: #9810fa;
+}
+.parttwo .outer .in {
+  border-radius: 50%;
+}
+
+.more img {
+  width: 50%;
+  float: left;
+  border-radius: 20px;
+}
+.more .group {
+  width: 50%;
+  float: left;
+  padding-left: 60px;
+}
+.more .item {
+  border-left: solid 5px #000000;
+  padding-left: 30px;
+  margin-bottom: 50px;
+}
+#our-members .items {
+  padding: 30px 0;
+}
+#our-members .itemhead img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  float: left;
+}
+#our-members .itemhead .titlehead {
+  float: left;
+}
+#our-members .item {
+  width: 33.33%;
+  float: left;
+  padding: 0 15px;
+}
+#our-members .item .itemone {
+
+
+   background-color: #eff6ff;
+  border: 1px solid #cbe2ff;
+  border-radius: 20px;
+}
+ #our-members .item .ineer {
+   padding: 50px 20px;
+
+}
+#our-members .item .itemtwo {
+  background-color: #ecfdf5;
+  border: 1px solid #a4f4cf;
+  border-radius: 20px;
+}
+#our-members .item .itemthree {
+  background-color: #faf5ff;
+  border: 1px solid #e9d4ff;
+  border-radius: 20px;
+}
+
+#our-members .infor .item {
+  width: 25%;
+}
+#our-members .infor .items {
+  background-color: #f1f5f9;
+  border: solid 1px #e2e8f0;
+  border-radius: 20px;
+  margin: 40px 0;
+  padding: 30px 40px;
+  text-align: center;
+}
+#our-members {
+  background-color: #f9fafb;
+  padding: 70px 0;
+}
+
+input,
+select ,textarea{
+  padding: 20px 30px;
+  border: solid 1px #d1d5dc;
+  border-radius: 10px;
+  width: 100%;
+  background-color: #f9fafb;
+  margin: 20px auto;
+  text-align: center;
+}
+textarea {
+  resize: none;
+  padding: 24px 32px;
+}
+label {
+  display: block;
+  text-align: left;
+  font-size: 16px;
+}
+.formstyle {
+  width: 50%;
+  margin: auto;
+  background-color: #f9fafb;
+  border-radius: 20px;
+  padding: 50px 40px;
+}
+.fname,
+.lname {
+  width: 50%;
+  float: left;
+  padding: 0 10px;
+}
+button {
+  color: #ffffff;
+  width: 100%;
+  background-color: #000000;
+  border-radius: 10px;
+  text-align: center;
+  margin: 20px auto;
+  padding: 20px 0;
+}
+.gools {
+  height: 100px;
+}
+#conclusion {
+  background-color: #101828;
+}
+#conclusion .items h3,
+.items h4 {
+  color: #ffffffff;
+}
+#conclusion h4 {
+  font-size: 15px;
+}
+.fonth {
+  font-size: 18px;
+}
+.fitcore {
+  width: 50%;
+  float: left;
+}
+.QuickLinks {
+  width: 25%;
+  float: left;
+}
+.contactInfo {
+  width: 25%;
+  float: left;
+}
+#conclusion .items {
+  padding: 40px 30px;
+}
+.social .link {
+  float: left;
+  list-style: none;
+  padding: 5px 15px;
+  color: #99a1af;
+  font-size: 20px;
+}
+.list li {
+  padding: 10px 0;
+  text-align: left;
+  list-style: none;
+}
+hr {
+  color: #99a1af;
+}
+.right {
+  float: left;
+  color: #99a1af;
+  padding: 20px 0 50px 0;
+}
+.left {
+  float: right;
+  color: #99a1af;
+}
+.ulend li {
+  float: left;
+  padding: 5px;
+  list-style: none;
+}
+.contac li {
+  list-style: none;
+}
+a {
+  color: #99a1af;
+  text-decoration: none;
+}
